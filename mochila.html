@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mochila</title>
+    <link rel="stylesheet" href="mochila.css">
+</head>
+<body>
+    <header>
+        <h1>Mochila</h1>
+    </header>
+     <section class="card">
+      <div class="peso-header">
+        <span>Peso actual</span>
+        <span id="pesoTexto">0 / 15 kg</span>
+      </div>
+ 
+      <div class="barra-contenedor">
+        <div id="barra" class="barra-relleno"></div>
+      </div>
+ 
+      <p id="avisoMsg" class="aviso-msg"></p>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="mNombre">Producto</label>
+          <input id="mNombre" type="text" placeholder="Ej: Botella de agua">
+        </div>
+        <div class="form-group small">
+          <label for="mPeso">Kg c/u</label>
+          <input id="mPeso" type="number" placeholder="1.5" min="0.1" step="0.1">
+        </div>
+        <div class="form-group small">
+          <label for="mCantidad">Cantidad</label>
+          <input id="mCantidad" type="number" placeholder="1" min="1" step="1">
+        </div>
+      </div>
+ 
+      <button id="agregarBtn">Agregar a la mochila</button>
+ 
+      <div id="listaItems" class="lista-items"></div>
+ 
+    </section>
+    <script src="mochila.js"></script>
+</body>
+</html>

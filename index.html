@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtros</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <section class="espacio">
+      <h2>Buscador con filtro por categoría</h2>
+ 
+      <div class="buscador">
+        <input id="buscarform" type="text" placeholder="Buscar por nombre">
+        <select id="seleccionar">
+          <option value="todas">Todas</option>
+          <option value="tecnologia">Tecnología</option>
+          <option value="hogar">Hogar</option>
+          <option value="ropa">Ropa</option>
+        </select>
+      </div>
+ 
+      <p id="contador" class="contador-resultado"></p>
+      <div id="resultados"></div>
+    </section>
+    <script src="index.js"></script>
+</body>
+</html>
